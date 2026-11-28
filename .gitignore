@@ -27,3 +27,12 @@ Thumbs.db
 
 # Interim static site package (built by scripts/deploy.sh)
 static_site/dist/
+
+# Local AI and design tooling (kept on disk, not in the repo)
+.claude/
+.github/agents/
+.github/hooks/
+.github/skills/
+.impeccable/
+skills-lock.json
+submission/make_pdfs.py
